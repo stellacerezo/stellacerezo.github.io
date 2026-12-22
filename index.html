@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stella Cerezo — Actrice</title>
-<meta name="description" content="Stella Cerezo, actrice. Cinéma, musique, mannequinat et publicité.">
+<meta name="description" content="Stella Cerezo, actrice, chanteuse, compositrice et modèle. Cinéma, musique, mannequinat et publicité.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;800;900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;1,6..96,500&family=Anton&family=Tenor+Sans&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
@@ -123,7 +123,8 @@
   .list li{display:block!important}
   .list li span{display:block;font-size:.9rem}
   @media (max-width:860px){.hero{grid-template-columns:1fr}.hero .portrait{justify-self:start;max-width:380px}}
-  @media (max-width:640px){.logo{font-size:1.05rem;white-space:nowrap}.nav ul{gap:.7rem}.nav ul a{font-size:.68rem;letter-spacing:.14em}}
+  @media (max-width:640px){.logo{font-size:1.05rem;white-space:nowrap}.nav ul{gap:0;justify-content:space-between;width:100%}.nav ul a{font-size:.66rem;letter-spacing:.1em}}
+  @media (max-width:360px){.nav ul a{font-size:.62rem;letter-spacing:.05em}}
   /* Hero plein cadre : photo en fond, fond gris clair prolongé autour */
   .bighero{position:relative;min-height:calc(100vh - 64px);background:#EFEFEF;overflow:hidden;display:flex;align-items:center}
   .bighero .bg{position:absolute;right:0;bottom:0;height:100%;width:auto;max-width:none;
@@ -172,10 +173,10 @@
   .campaign figure{aspect-ratio:4/5;border-radius:6px;overflow:hidden}
   .campaign img{width:100%;height:100%;object-fit:cover}
   .langs{display:flex;gap:.55rem;margin-left:1.2rem;align-items:center}
-  .langs button{width:20px;height:20px;padding:0;border:none;border-radius:50%;overflow:hidden;cursor:pointer;opacity:.5;background:none;box-shadow:0 0 0 1px rgba(34,8,15,.18);transition:opacity .2s}
-  .langs button svg{width:100%;height:100%;display:block}
-  .langs button[aria-pressed="true"]{opacity:1;box-shadow:0 0 0 2px var(--petale),0 0 0 3px var(--cerise)}
-  .langs button:hover{opacity:1}
+  .langs a{display:block;width:20px;height:20px;padding:0;border:none;border-radius:50%;overflow:hidden;cursor:pointer;opacity:.5;background:none;box-shadow:0 0 0 1px rgba(34,8,15,.18);transition:opacity .2s}
+  .langs a svg{width:100%;height:100%;display:block}
+  .langs a[aria-current="true"]{opacity:1;box-shadow:0 0 0 2px var(--petale),0 0 0 3px var(--cerise)}
+  .langs a:hover{opacity:1}
   header.nav nav{margin-left:auto}
   @media (max-width:640px){header.nav .wrap{flex-wrap:wrap;height:auto;padding-block:.6rem;row-gap:.4rem}header.nav nav{order:3;width:100%;margin-left:0}.langs{margin-left:auto}}
   /* Book : noir et blanc, couleur au survol / clic */
@@ -285,12 +286,19 @@
   .langcv .cvblock{margin-top:0}
   @media (max-width:760px){.langcv{grid-template-columns:1fr;gap:1rem}}
 </style>
+<link rel="canonical" href="https://www.stella-cerezo.fr/">
+<link rel="alternate" hreflang="fr" href="https://www.stella-cerezo.fr/">
+<link rel="alternate" hreflang="es" href="https://www.stella-cerezo.fr/es/">
+<link rel="alternate" hreflang="en" href="https://www.stella-cerezo.fr/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.stella-cerezo.fr/">
 <meta property="og:title" content="Stella Cerezo — Actrice">
-<meta property="og:description" content="Actrice, chanteuse, compositrice et modèle.">
-<meta property="og:image" content="img/portrait-hd.jpg">
+<meta property="og:description" content="Stella Cerezo, actrice, chanteuse, compositrice et modèle. Cinéma, musique, mannequinat et publicité.">
+<meta property="og:image" content="https://www.stella-cerezo.fr/img/portrait-hd.jpg">
+<meta property="og:url" content="https://www.stella-cerezo.fr/">
 <meta property="og:type" content="profile">
+<meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Stella Cerezo", "jobTitle": ["Actrice", "Chanteuse", "Compositrice", "Modèle"], "image": "img/portrait-hd.jpg", "sameAs": ["https://www.instagram.com/stella.cerezo/", "https://youtu.be/19kX55jwmLE"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Stella Cerezo", "url": "https://www.stella-cerezo.fr/", "jobTitle": ["Actrice", "Chanteuse", "Compositrice", "Modèle"], "image": "https://www.stella-cerezo.fr/img/portrait-hd.jpg", "sameAs": ["https://www.instagram.com/stella.cerezo/", "https://youtu.be/19kX55jwmLE", "https://youtu.be/u57qeKLf_lo"]}</script>
 </head>
 <body>
 
@@ -303,13 +311,13 @@
         <li><a href="#musique">Musique</a></li>
         <li><a href="#modele">Modèle</a></li>
         <li><a href="#pub">Pub</a></li>
-        <li class="hide-sm"><a href="#contact">Contact</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
     <div class="langs" role="group" aria-label="Langue">
-      <button type="button" data-lang="fr" aria-label="Français" aria-pressed="true"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 3 2"><rect width="1" height="2" fill="#002395"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ED2939"/></svg></button>
-      <button type="button" data-lang="es" aria-label="Español" aria-pressed="false"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></svg></button>
-      <button type="button" data-lang="en" aria-label="English" aria-pressed="false"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 60 30"><clipPath id="uk"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg></button>
+      <a href="./" hreflang="fr" lang="fr" aria-label="Français" aria-current="true"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 3 2"><rect width="1" height="2" fill="#002395"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ED2939"/></svg></a>
+      <a href="es/" hreflang="es" lang="es" aria-label="Español" aria-current="false"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 3 2"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></svg></a>
+      <a href="en/" hreflang="en" lang="en" aria-label="English" aria-current="false"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 60 30"><clipPath id="uk"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg></a>
     </div>
   </div>
 </header>
@@ -349,7 +357,7 @@
       </ol>
       <h3 class="sub">Théâtre</h3>
       <ol class="filmo">
-        <li><span class="y">2026</span><span class="t">Roméo Juliette Materials</span><span class="r">Rôles de Juliette &amp; Samson</span><span class="d">Mise en scène Karl Phillipe Kokou</span></li>
+        <li><span class="y">2026</span><span class="t">Roméo Juliette Materials</span><span class="r">Rôles de Juliette &amp; Samson</span><span class="d">Mise en scène Karl Kokou</span></li>
       </ol>
 
       <div class="parcours">
@@ -461,7 +469,7 @@
         <figure tabindex="0"><img class="col" src="img/b6c.jpg" alt="Stella Cerezo, regard par-dessus l'épaule" loading="lazy"><img class="bw" src="img/b6bw.jpg" alt="" aria-hidden="true" loading="lazy"></figure>
         <figure class="lead lead2" tabindex="0"><img class="col" src="img/b7c.jpg" alt="Stella Cerezo, tête inclinée, gilet en jean bleu" loading="lazy"><img class="bw" src="img/b7bw.jpg" alt="" aria-hidden="true" loading="lazy"></figure>
       </div>
-      <h3 class="sub">Plein pied</h3>
+      <h3 class="sub">En pied</h3>
       <div class="pleinpied">
         <figure><img src="img/pp6.jpg" alt="Stella Cerezo en plein pied, de profil droit" loading="lazy"></figure>
         <figure><img src="img/pp3.jpg" alt="Stella Cerezo en plein pied, de trois quarts" loading="lazy"></figure>
@@ -535,7 +543,7 @@
         <div><dt>Basée en</dt><dd>Île-de-France · véhiculée</dd></div>
       </dl>
     </div>
-    <div class="wrap"><footer>© 2026 Stella Cerezo</footer></div>
+    <div class="wrap"><footer>© 2026 Stella Cerezo · <a href="mentions-legales.html">Mentions légales</a></footer></div>
   </section>
 </main>
   <div class="cvmodal" id="cvmodal" hidden role="dialog" aria-modal="true" aria-label="CV de Stella Cerezo">
@@ -551,17 +559,6 @@
 
 
 <script>
-  // Traduction FR / ES / EN
-  const I18N={"Cinéma": {"es": "Cine", "en": "Film"}, "Musique": {"es": "Música", "en": "Music"}, "Modèle": {"es": "Modelo", "en": "Modelling"}, "Pub": {"es": "Publicidad", "en": "Ads"}, "Contact": {"es": "Contacto", "en": "Contact"}, "Actrice, chanteuse, compositrice et modèle. Joue en français, espagnol et anglais.": {"es": "Actriz, cantante, compositora y modelo. Actúa en francés, español e inglés.", "en": "Actress, singer, songwriter and model. Acts in French, Spanish and English."}, "Longs, courts métrages et séries. Bande démo ci-dessous.": {"es": "Largometrajes, cortometrajes y series. Videobook a continuación.", "en": "Feature films, shorts and series. Showreel below."}, "Rôle principal": {"es": "Papel principal", "en": "Lead role"}, "Série · sitcom": {"es": "Serie · sitcom", "en": "Series · sitcom"}, "Comédie satirique": {"es": "Comedia satírica", "en": "Satirical comedy"}, "De Louis Vignes · Studio Café Film": {"es": "De Louis Vignes · Studio Café Film", "en": "By Louis Vignes · Studio Café Film"}, "De Noé Deza Dja · Production France TV": {"es": "De Noé Deza Dja · Producción France TV", "en": "By Noé Deza Dja · Produced by France TV"}, "Court métrage": {"es": "Cortometraje", "en": "Short film"}, "D'Arezki Abdelaziz · Diffusé sur France TV": {"es": "De Arezki Abdelaziz · Emitido en France TV", "en": "By Arezki Abdelaziz · Aired on France TV"}, "Théâtre": {"es": "Teatro", "en": "Theatre"}, "Rôles de Juliette & Samson": {"es": "Papeles de Juliette y Samson", "en": "Roles: Juliette & Samson"}, "Mise en scène Karl Phillipe Kokou": {"es": "Dirección: Karl Phillipe Kokou", "en": "Directed by Karl Phillipe Kokou"}, "Formation": {"es": "Formación", "en": "Training"}, "— Conservatoire à rayonnement régional": {"es": "— Conservatorio regional", "en": "— Regional conservatory"}, "— coaching Anissa Allali": {"es": "— coaching con Anissa Allali", "en": "— coaching with Anissa Allali"}, "— coaching Leslie Tompson": {"es": "— coaching con Leslie Tompson", "en": "— coaching with Leslie Tompson"}, "BUAP, Puebla (Mexique)": {"es": "BUAP, Puebla (México)", "en": "BUAP, Puebla (Mexico)"}, "— cours de théâtre": {"es": "— clases de teatro", "en": "— acting classes"}, "Aptitudes": {"es": "Habilidades", "en": "Skills"}, "Piano — 8 ans de conservatoire, composition": {"es": "Piano — 8 años de conservatorio, composición", "en": "Piano — 8 years at the conservatory, composition"}, "Chant": {"es": "Canto", "en": "Singing"}, "Danse hip-hop, modern-jazz et contemporain (notions)": {"es": "Danza hip-hop, modern jazz y contemporánea (nociones)", "en": "Dance: hip-hop, modern jazz and contemporary (basics)"}, "Tissu aérien (notions)": {"es": "Telas aéreas (nociones)", "en": "Aerial silks (basics)"}, "Équitation — Galop 2": {"es": "Equitación — Galop 2", "en": "Horse riding — Galop 2"}, "Permis B": {"es": "Carné de conducir B", "en": "Driving licence (B)"}, "Langues": {"es": "Idiomas", "en": "Languages"}, "Chanteuse, pianiste et compositrice.": {"es": "Cantante, pianista y compositora.", "en": "Singer, pianist and songwriter."}, "Single · extrait": {"es": "Single · fragmento", "en": "Single · preview"}, "Voir le clip sur YouTube": {"es": "Ver el videoclip en YouTube", "en": "Watch the video on YouTube"}, "Clip officiel": {"es": "Videoclip oficial", "en": "Official music video"}, "Book photo.": {"es": "Book de fotos.", "en": "Portfolio."}, "Plein pied": {"es": "Cuerpo entero", "en": "Full length"}, "Mensurations": {"es": "Medidas", "en": "Measurements"}, "Taille": {"es": "Estatura", "en": "Height"}, "Poitrine": {"es": "Pecho", "en": "Bust"}, "Tour de taille": {"es": "Cintura", "en": "Waist"}, "Hanches": {"es": "Caderas", "en": "Hips"}, "Bassin": {"es": "Cadera baja", "en": "Low hips"}, "Pointure": {"es": "Talla de calzado (EU)", "en": "Shoe size (EU)"}, "Cheveux": {"es": "Cabello", "en": "Hair"}, "Yeux": {"es": "Ojos", "en": "Eyes"}, "Bruns": {"es": "Castaño", "en": "Brown"}, "Marron foncé": {"es": "Marrón oscuro", "en": "Dark brown"}, "Castings, collaborations, demandes presse : contact direct par email ou Instagram.": {"es": "Castings, colaboraciones, prensa: contacto directo por email o Instagram.", "en": "Castings, collaborations, press: direct contact by email or Instagram."}, "Basée en": {"es": "Ubicación", "en": "Based in"}, "Shooting": {"es": "Sesiones de fotos", "en": "Photo shoots"}, "Voir la bande démo sur YouTube": {"es": "Ver el videobook en YouTube", "en": "Watch the showreel on YouTube"}, "Campagnes publicitaires.": {"es": "Campañas publicitarias.", "en": "Advertising campaigns."}, "Français": {"es": "Francés", "en": "French"}, "Espagnol": {"es": "Español", "en": "Spanish"}, "Anglais": {"es": "Inglés", "en": "English"}, "Vietnamien": {"es": "Vietnamita", "en": "Vietnamese"}, "maternel": {"es": "nativo", "en": "native"}, "courant": {"es": "fluido", "en": "fluent"}, "notions": {"es": "nociones", "en": "basics"}, "Île-de-France · véhiculée": {"es": "Île-de-France (región de París) · con vehículo propio", "en": "Île-de-France (Paris region) · has a car"}, "Consulter le CV": {"es": "Ver el CV", "en": "View résumé"}, "Télécharger le CV": {"es": "Descargar el CV", "en": "Download résumé"}};
-  const nodes=[];(function walk(n){for(const c of n.childNodes){if(c.nodeType===3){const k=c.nodeValue.trim();if(I18N[k])nodes.push([c,c.nodeValue,k]);}else if(c.nodeType===1&&!/SCRIPT|STYLE/.test(c.tagName))walk(c);}})(document.body);
-  function setLang(l){
-    nodes.forEach(([n,orig,k])=>{n.nodeValue=l==='fr'?orig:orig.replace(k,I18N[k][l]);});
-    document.documentElement.lang=l;
-    document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
-    try{localStorage.setItem('lang',l)}catch(e){}
-  }
-  document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-  try{const s=localStorage.getItem('lang');if(s&&s!=='fr')setLang(s)}catch(e){}
   // Book : clic pour basculer couleur / noir et blanc (tactile)
   document.querySelectorAll('.book2 figure').forEach(f=>{f.addEventListener('click',()=>f.classList.toggle('on'));f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f.classList.toggle('on')}})});
   // Lecteur audio Otra Vez
